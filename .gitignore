@@ -1,0 +1,244 @@
+# WebAssembly Game Engine .gitignore
+
+# ===================================
+# Node.js Dependencies
+# ===================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Package manager lock files (keep package-lock.json, ignore others)
+yarn.lock
+pnpm-lock.yaml
+
+# ===================================
+# Build Outputs
+# ===================================
+# Main build directory
+build/
+dist/
+out/
+
+# CMake build files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+!CMakeLists.txt
+!emscripten.cmake
+
+# Emscripten outputs
+*.wasm
+*.js.mem
+*.html.mem
+*.data
+*.symbols
+*.temp
+
+# Object files
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+
+# Executables
+*.exe
+*.out
+*.app
+
+# ===================================
+# Development Tools
+# ===================================
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Visual Studio
+*.vcxproj.user
+*.vcxproj.filters
+*.sln.docstates
+.vs/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.orig
+
+# ===================================
+# Environment & Configuration
+# ===================================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# ===================================
+# Asset Pipeline & Cache
+# ===================================
+# Processed/optimized assets
+assets/processed/
+assets/cache/
+*.atlas
+*.compressed
+
+# Texture compilation outputs
+*.dds
+*.ktx
+*.astc
+
+# Audio compilation outputs
+*.ogg.cache
+*.wav.cache
+
+# ===================================
+# Testing & Coverage
+# ===================================
+coverage/
+*.gcov
+*.gcda
+*.gcno
+.nyc_output/
+junit.xml
+test-results/
+
+# Unity Test Framework (C)
+unity_test_*
+*.testresults
+
+# Jest (JavaScript)
+jest_*
+__tests__/__snapshots__/
+
+# ===================================
+# Profiling & Debugging
+# ===================================
+# Profiler outputs
+*.prof
+*.trace
+*.perf
+gmon.out
+
+# Memory debugging
+valgrind.log
+*.memcheck
+
+# Performance analysis
+*.flamegraph
+
+# ===================================
+# Platform Specific
+# ===================================
+# Windows
+*.lnk
+*.manifest
+*.res
+*.rc
+
+# macOS
+.AppleDouble
+.LSOverride
+Icon?
+._*
+
+# Linux
+*.AppImage
+
+# ===================================
+# Version Control
+# ===================================
+# Backup files
+*.orig
+*.rej
+*_BACKUP_*
+*_BASE_*
+*_LOCAL_*
+*_REMOTE_*
+
+# ===================================
+# Documentation Build
+# ===================================
+docs/build/
+docs/_build/
+*.pdf.log
+
+# ===================================
+# Logs
+# ===================================
+logs/
+*.log
+*.log.*
+npm-debug.log*
+yarn-debug.log*
+lerna-debug.log*
+
+# Runtime logs
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# ===================================
+# Package & Distribution
+# ===================================
+# npm package
+*.tgz
+
+# Archive files
+*.tar.gz
+*.zip
+*.rar
+*.7z
+
+# ===================================
+# Optional: Large Assets
+# ===================================
+# Uncomment these lines if you want to exclude large asset files
+# and use Git LFS instead
+
+# Large textures (>10MB)
+# *.png
+# *.jpg
+# *.jpeg
+# *.tga
+# *.exr
+# *.hdr
+
+# Large audio files (>5MB)
+# *.wav
+# *.flac
+# *.aiff
+
+# Large model files (>5MB)
+# *.fbx
+# *.obj
+# *.dae
+# *.blend
+
+# Videos
+# *.mp4
+# *.mov
+# *.avi
+
+# ===================================
+# Keep Important Files
+# ===================================
+# Ensure these are never ignored
+!.gitkeep
+!.gitignore
+!README.md
+!LICENSE
+!package.json
+!CMakeLists.txt
